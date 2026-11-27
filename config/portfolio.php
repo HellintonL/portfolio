@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 // Personalize este arquivo antes da publicação. Valores de contato vazios são omitidos.
 return [
-    'name' => 'André Valença (demonstração)',
-    'professional_name' => 'André Valença',
+    'name' => 'Hellinton Lima (demonstração)',
+    'professional_name' => 'Hellinton Lima',
     'role' => 'Estudante de cibersegurança e redes',
     'headline' => 'Redes. Segurança. Prática.',
     'description' => 'Estudos demonstrativos de redes, Linux e segurança em ambientes autorizados.',
