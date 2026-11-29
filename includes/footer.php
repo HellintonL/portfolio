@@ -1,5 +1,5 @@
 <footer class="site-footer"><a class="brand" href="#inicio"><span class="brand-mark">R<span>/</span>P</span><span>RED PROTOCOL<small>TECNOLOGIA COM PROPÓSITO</small></span></a>
-    <p>Conteúdo demonstrativo configurável. Personalize antes de publicar.</p><a href="#inicio">Voltar ao início ↑</a><small>© <?= date('Y') ?> <?= e($c['professional_name']) ?></small>
+    <a href="#inicio">Voltar ao início ↑</a><small>© <?= date('Y') ?> <?= e($c['professional_name']) ?></small>
 </footer>
 <script src="assets/js/topology.js?v=<?= filemtime(__DIR__ . "/../assets/js/topology.js") ?>" defer></script>
 <script src="assets/js/network-map.js" defer></script>
